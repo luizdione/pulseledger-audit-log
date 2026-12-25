@@ -2,13 +2,13 @@
   "schema": "pulseledger-sha256-chain/v1",
   "market": "EU",
   "hash_algorithm": "SHA-256 (canonical sorted-key JSON, prev_hash chained from 64 zeros)",
-  "exported_at_utc": "2026-12-11T21:38:06Z",
+  "exported_at_utc": "2026-12-25T03:00:08Z",
   "verification": {
     "valid": true,
-    "count": 1,
+    "count": 8,
     "first_date": "2026-12-11",
-    "last_date": "2026-12-11",
-    "last_hash": "8afbab38843fec9a93edff17560d3ed686e82b8352bae661a4e1d78535386aa8",
+    "last_date": "2026-12-23",
+    "last_hash": "aa1216d0cc385df72e2a226673f3828b8beba5470fd385ec16af063f0a58980b",
     "error": null
   },
   "records": [
@@ -24,6 +24,97 @@
       "active_pillars_count": 3,
       "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
       "hash_sha256": "8afbab38843fec9a93edff17560d3ed686e82b8352bae661a4e1d78535386aa8"
+    },
+    {
+      "market": "EU",
+      "seq": 2,
+      "trading_date": "2026-12-14",
+      "published_at_utc": "2026-12-14T12:01:08Z",
+      "risk_score": 66.5,
+      "risk_band": "ALERT",
+      "macro_score": 75,
+      "macro_band": "RESTRICTIVE",
+      "active_pillars_count": 3,
+      "prev_hash": "8afbab38843fec9a93edff17560d3ed686e82b8352bae661a4e1d78535386aa8",
+      "hash_sha256": "fc41e6b3d6c523b199f06dc100ad07e183604119de87e6e29788734789e8c92d"
+    },
+    {
+      "market": "EU",
+      "seq": 3,
+      "trading_date": "2026-12-15",
+      "published_at_utc": "2026-12-15T12:01:06Z",
+      "risk_score": 66.5,
+      "risk_band": "ALERT",
+      "macro_score": 75,
+      "macro_band": "RESTRICTIVE",
+      "active_pillars_count": 3,
+      "prev_hash": "fc41e6b3d6c523b199f06dc100ad07e183604119de87e6e29788734789e8c92d",
+      "hash_sha256": "e0889b96c19758599d26315912bf82e19ce98d55731eb5459ce08d51ed5919b0"
+    },
+    {
+      "market": "EU",
+      "seq": 4,
+      "trading_date": "2026-12-16",
+      "published_at_utc": "2026-12-16T12:01:03Z",
+      "risk_score": 66.5,
+      "risk_band": "ALERT",
+      "macro_score": 75,
+      "macro_band": "RESTRICTIVE",
+      "active_pillars_count": 3,
+      "prev_hash": "e0889b96c19758599d26315912bf82e19ce98d55731eb5459ce08d51ed5919b0",
+      "hash_sha256": "ede63a60aca9b1cc71bb556676d7a65a5fdb3c5eb0a26ac45d35b17148a9daaf"
+    },
+    {
+      "market": "EU",
+      "seq": 5,
+      "trading_date": "2026-12-17",
+      "published_at_utc": "2026-12-17T12:01:00Z",
+      "risk_score": 66.5,
+      "risk_band": "ALERT",
+      "macro_score": 75,
+      "macro_band": "RESTRICTIVE",
+      "active_pillars_count": 3,
+      "prev_hash": "ede63a60aca9b1cc71bb556676d7a65a5fdb3c5eb0a26ac45d35b17148a9daaf",
+      "hash_sha256": "36bb36055495dc98bd38163b60774118a5bb347cdf64f92d84edd06bfe6cead4"
+    },
+    {
+      "market": "EU",
+      "seq": 6,
+      "trading_date": "2026-12-21",
+      "published_at_utc": "2026-12-21T12:01:03Z",
+      "risk_score": 66.5,
+      "risk_band": "ALERT",
+      "macro_score": 50,
+      "macro_band": "RESTRICTIVE",
+      "active_pillars_count": 2,
+      "prev_hash": "36bb36055495dc98bd38163b60774118a5bb347cdf64f92d84edd06bfe6cead4",
+      "hash_sha256": "c964b6b3e60bb3790a09cbb3d9ff37f914ca7a00ea32b279d316d206db942852"
+    },
+    {
+      "market": "EU",
+      "seq": 7,
+      "trading_date": "2026-12-22",
+      "published_at_utc": "2026-12-22T12:01:01Z",
+      "risk_score": 66.5,
+      "risk_band": "ALERT",
+      "macro_score": 50,
+      "macro_band": "RESTRICTIVE",
+      "active_pillars_count": 2,
+      "prev_hash": "c964b6b3e60bb3790a09cbb3d9ff37f914ca7a00ea32b279d316d206db942852",
+      "hash_sha256": "9551bb10dca02a20031d49c0f3cff5dbb186497e85b37d273a01354ee9f248b1"
+    },
+    {
+      "market": "EU",
+      "seq": 8,
+      "trading_date": "2026-12-23",
+      "published_at_utc": "2026-12-23T12:01:02Z",
+      "risk_score": 66.5,
+      "risk_band": "ALERT",
+      "macro_score": 50,
+      "macro_band": "RESTRICTIVE",
+      "active_pillars_count": 2,
+      "prev_hash": "9551bb10dca02a20031d49c0f3cff5dbb186497e85b37d273a01354ee9f248b1",
+      "hash_sha256": "aa1216d0cc385df72e2a226673f3828b8beba5470fd385ec16af063f0a58980b"
     }
   ]
 }

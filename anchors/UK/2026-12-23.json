@@ -1,0 +1,16 @@
+{
+  "schema": "pulseledger-sha256-anchor/v1",
+  "market": "UK",
+  "seq": 8,
+  "trading_date": "2026-12-23",
+  "published_at_utc": "2026-12-23T12:01:02Z",
+  "risk_score": 64.8,
+  "risk_band": "NORMAL",
+  "macro_score": 50,
+  "macro_band": "RESTRICTIVE",
+  "active_pillars_count": 2,
+  "prev_hash": "d8995600b5bd5a57c2b1ae8d8ddbe2a6f4129d415ba26ede17f18b9b30ac2111",
+  "hash_sha256": "f78225034ffd9735595dd3fc2d640996c963e37acbf12676c83da53be3e8f5b2",
+  "verify_url": "https://pulseledger.io/api/public/verify?market=UK",
+  "informational_only": true
+}

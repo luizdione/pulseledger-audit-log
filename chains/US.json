@@ -2,13 +2,13 @@
   "schema": "pulseledger-sha256-chain/v1",
   "market": "US",
   "hash_algorithm": "SHA-256 (canonical sorted-key JSON, prev_hash chained from 64 zeros)",
-  "exported_at_utc": "2026-12-11T21:38:04Z",
+  "exported_at_utc": "2026-12-25T03:00:07Z",
   "verification": {
     "valid": true,
-    "count": 2,
+    "count": 10,
     "first_date": "2026-12-10",
-    "last_date": "2026-12-11",
-    "last_hash": "7c6551c1dd51a71bf773a9c5371c598308bbacab4071201ecc48688c02ba37f8",
+    "last_date": "2026-12-24",
+    "last_hash": "30420299500a2a79e2d820c79e6c7af6b2ddc008cff6d31f4e5f00508c08667b",
     "error": null
   },
   "records": [
@@ -37,6 +37,110 @@
       "active_pillars_count": 2,
       "prev_hash": "0373e511fb7462ab9dd46815a720694f3fdf1d98fc3227e82dbda3754198be0c",
       "hash_sha256": "7c6551c1dd51a71bf773a9c5371c598308bbacab4071201ecc48688c02ba37f8"
+    },
+    {
+      "market": "US",
+      "seq": 3,
+      "trading_date": "2026-12-14",
+      "published_at_utc": "2026-12-14T12:01:06Z",
+      "risk_score": 66.5,
+      "risk_band": "ALERT",
+      "macro_score": 50,
+      "macro_band": "RESTRICTIVE",
+      "active_pillars_count": 2,
+      "prev_hash": "7c6551c1dd51a71bf773a9c5371c598308bbacab4071201ecc48688c02ba37f8",
+      "hash_sha256": "eea0b3208e3e954ece5acbcc0299489ff426e1a71711c7a783786d1e34232764"
+    },
+    {
+      "market": "US",
+      "seq": 4,
+      "trading_date": "2026-12-15",
+      "published_at_utc": "2026-12-15T12:01:04Z",
+      "risk_score": 66.5,
+      "risk_band": "ALERT",
+      "macro_score": 50,
+      "macro_band": "RESTRICTIVE",
+      "active_pillars_count": 2,
+      "prev_hash": "eea0b3208e3e954ece5acbcc0299489ff426e1a71711c7a783786d1e34232764",
+      "hash_sha256": "7a5e3e295e0ea6f93cc46eb023334b7b44e0cc30636145bde56f5256654a1740"
+    },
+    {
+      "market": "US",
+      "seq": 5,
+      "trading_date": "2026-12-16",
+      "published_at_utc": "2026-12-16T12:01:02Z",
+      "risk_score": 66.5,
+      "risk_band": "ALERT",
+      "macro_score": 50,
+      "macro_band": "RESTRICTIVE",
+      "active_pillars_count": 2,
+      "prev_hash": "7a5e3e295e0ea6f93cc46eb023334b7b44e0cc30636145bde56f5256654a1740",
+      "hash_sha256": "8cc3dbd123a6ade49b58b2ed3815415aa6d2d919ee6e397ebe307e46dc54ddfd"
+    },
+    {
+      "market": "US",
+      "seq": 6,
+      "trading_date": "2026-12-17",
+      "published_at_utc": "2026-12-17T12:01:00Z",
+      "risk_score": 66.5,
+      "risk_band": "ALERT",
+      "macro_score": 50,
+      "macro_band": "RESTRICTIVE",
+      "active_pillars_count": 2,
+      "prev_hash": "8cc3dbd123a6ade49b58b2ed3815415aa6d2d919ee6e397ebe307e46dc54ddfd",
+      "hash_sha256": "c8c935e58cac2fcb4fd39351d45fdff01cb113eda47c7efbbb01c2cd1e61a68e"
+    },
+    {
+      "market": "US",
+      "seq": 7,
+      "trading_date": "2026-12-21",
+      "published_at_utc": "2026-12-21T12:01:02Z",
+      "risk_score": 66.5,
+      "risk_band": "ALERT",
+      "macro_score": 25,
+      "macro_band": "CAUTION",
+      "active_pillars_count": 1,
+      "prev_hash": "c8c935e58cac2fcb4fd39351d45fdff01cb113eda47c7efbbb01c2cd1e61a68e",
+      "hash_sha256": "63b4317488ff8eeaef48fabc779bf0876d11cc362d08499a3690f2d8be5fceb5"
+    },
+    {
+      "market": "US",
+      "seq": 8,
+      "trading_date": "2026-12-22",
+      "published_at_utc": "2026-12-22T12:01:00Z",
+      "risk_score": 66.5,
+      "risk_band": "ALERT",
+      "macro_score": 25,
+      "macro_band": "CAUTION",
+      "active_pillars_count": 1,
+      "prev_hash": "63b4317488ff8eeaef48fabc779bf0876d11cc362d08499a3690f2d8be5fceb5",
+      "hash_sha256": "a5d8c2e4bd6920ae16da408870b7562bd2c0d3af468de19e777444bdf8922b6a"
+    },
+    {
+      "market": "US",
+      "seq": 9,
+      "trading_date": "2026-12-23",
+      "published_at_utc": "2026-12-23T12:01:01Z",
+      "risk_score": 66.5,
+      "risk_band": "ALERT",
+      "macro_score": 25,
+      "macro_band": "CAUTION",
+      "active_pillars_count": 1,
+      "prev_hash": "a5d8c2e4bd6920ae16da408870b7562bd2c0d3af468de19e777444bdf8922b6a",
+      "hash_sha256": "84ed75967fb4eec29e112504bd956ac60d8b778a6e92904b46417b4155527f19"
+    },
+    {
+      "market": "US",
+      "seq": 10,
+      "trading_date": "2026-12-24",
+      "published_at_utc": "2026-12-24T12:01:02Z",
+      "risk_score": 66.5,
+      "risk_band": "ALERT",
+      "macro_score": 25,
+      "macro_band": "CAUTION",
+      "active_pillars_count": 1,
+      "prev_hash": "84ed75967fb4eec29e112504bd956ac60d8b778a6e92904b46417b4155527f19",
+      "hash_sha256": "30420299500a2a79e2d820c79e6c7af6b2ddc008cff6d31f4e5f00508c08667b"
     }
   ]
 }

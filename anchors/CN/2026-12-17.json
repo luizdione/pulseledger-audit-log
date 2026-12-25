@@ -1,0 +1,16 @@
+{
+  "schema": "pulseledger-sha256-anchor/v1",
+  "market": "CN",
+  "seq": 5,
+  "trading_date": "2026-12-17",
+  "published_at_utc": "2026-12-17T12:01:00Z",
+  "risk_score": 56.6,
+  "risk_band": "NORMAL",
+  "macro_score": 25,
+  "macro_band": "CAUTION",
+  "active_pillars_count": 1,
+  "prev_hash": "9f938e904015026f996b63c19633caa791d305a456df678aad51b2701cdb1183",
+  "hash_sha256": "ce4d01766049fd3b3e469969895a49fc0706cc30bf408b005675420d15885722",
+  "verify_url": "https://pulseledger.io/api/public/verify?market=CN",
+  "informational_only": true
+}
