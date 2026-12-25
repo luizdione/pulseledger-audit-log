@@ -1,0 +1,29 @@
+# Copies the sealed readings published at pulseledger.io into this repository on trading days.
+# The seal runs at 12:00 UTC, with a retry at 12:40 UTC.
+name: Update audit log
+on:
+  schedule:
+    - cron: "17 12 * * 1-5"
+    - cron: "52 12 * * 1-5"
+    - cron: "37 14 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update-log
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 update_log.py
+      - run: python3 verify_anchors.py
+      - name: Commit new records
+        run: |
+          git add anchors chains latest.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Leituras lacradas ate $(date -u +%F)"
+          git push
