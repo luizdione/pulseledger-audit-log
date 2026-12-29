@@ -2,13 +2,13 @@
   "schema": "pulseledger-sha256-chain/v1",
   "market": "CN",
   "hash_algorithm": "SHA-256 (canonical sorted-key JSON, prev_hash chained from 64 zeros)",
-  "exported_at_utc": "2026-12-28T22:28:15Z",
+  "exported_at_utc": "2026-12-29T19:57:57Z",
   "verification": {
     "valid": true,
-    "count": 10,
+    "count": 11,
     "first_date": "2026-12-11",
-    "last_date": "2026-12-28",
-    "last_hash": "f6961833045954b25ad779985bb96b0f9e360940c6d8c57e16b76306fdfd758b",
+    "last_date": "2026-12-29",
+    "last_hash": "f15120b19fe6b1c452e12fe2aa1253c8c8c2727309db8c6935d627266f0230fa",
     "error": null
   },
   "records": [
@@ -141,6 +141,19 @@
       "active_pillars_count": 0,
       "prev_hash": "32f0ec8b0f07a1cd9df0a5cfd5231e1cad3f7b16dc168c55f7fa015d0b30aadd",
       "hash_sha256": "f6961833045954b25ad779985bb96b0f9e360940c6d8c57e16b76306fdfd758b"
+    },
+    {
+      "market": "CN",
+      "seq": 11,
+      "trading_date": "2026-12-29",
+      "published_at_utc": "2026-12-29T12:01:03Z",
+      "risk_score": 60.2,
+      "risk_band": "NORMAL",
+      "macro_score": 0,
+      "macro_band": "FAVORABLE",
+      "active_pillars_count": 0,
+      "prev_hash": "f6961833045954b25ad779985bb96b0f9e360940c6d8c57e16b76306fdfd758b",
+      "hash_sha256": "f15120b19fe6b1c452e12fe2aa1253c8c8c2727309db8c6935d627266f0230fa"
     }
   ]
 }

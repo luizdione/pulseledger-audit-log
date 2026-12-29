@@ -1,0 +1,16 @@
+{
+  "schema": "pulseledger-sha256-anchor/v1",
+  "market": "BR",
+  "seq": 12,
+  "trading_date": "2026-12-29",
+  "published_at_utc": "2026-12-29T12:01:02Z",
+  "risk_score": 63.8,
+  "risk_band": "NORMAL",
+  "macro_score": 0,
+  "macro_band": "FAVORABLE",
+  "active_pillars_count": 0,
+  "prev_hash": "cc762224c964143daeff34013b43d315e72899b708f155c563188555d0ccd15e",
+  "hash_sha256": "6f664b777fbe03aea39a67392380c348e547a98c0fe900495506ff85250248e3",
+  "verify_url": "https://pulseledger.io/api/public/verify?market=BR",
+  "informational_only": true
+}
