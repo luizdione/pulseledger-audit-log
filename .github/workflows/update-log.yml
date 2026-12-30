@@ -1,8 +1,11 @@
-# Copies the sealed readings published at pulseledger.io into this repository on trading days.
-# The seal runs at 12:00 UTC, with a retry at 12:40 UTC.
+# Copies the sealed readings published at pulseledger.io into this repository.
+# Crypto 24/7 seals at 00:15 UTC (retry 00:45 UTC) every day.
+# Real-economy markets seal at 12:00 UTC (retry 12:40 UTC) on trading days.
 name: Update audit log
 on:
   schedule:
+    - cron: "22 0 * * *"
+    - cron: "52 0 * * *"
     - cron: "17 12 * * 1-5"
     - cron: "52 12 * * 1-5"
     - cron: "37 14 * * 1-5"
