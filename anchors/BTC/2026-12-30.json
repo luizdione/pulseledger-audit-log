@@ -1,0 +1,16 @@
+{
+  "schema": "pulseledger-sha256-anchor/v1",
+  "market": "BTC",
+  "seq": 1,
+  "trading_date": "2026-12-30",
+  "published_at_utc": "2026-12-30T20:18:45Z",
+  "risk_score": 57.6,
+  "risk_band": "NORMAL",
+  "macro_score": 75,
+  "macro_band": "RESTRICTIVE",
+  "active_pillars_count": 3,
+  "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "hash_sha256": "881822012efed4e98a0e9d0686122f6f2103bfd22179a1dd16baea5d1de37d80",
+  "verify_url": "https://pulseledger.io/api/public/verify?market=BTC",
+  "informational_only": true
+}

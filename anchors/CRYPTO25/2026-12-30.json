@@ -1,0 +1,16 @@
+{
+  "schema": "pulseledger-sha256-anchor/v1",
+  "market": "CRYPTO25",
+  "seq": 1,
+  "trading_date": "2026-12-30",
+  "published_at_utc": "2026-12-30T20:18:46Z",
+  "risk_score": 40.9,
+  "risk_band": "NORMAL",
+  "macro_score": 75,
+  "macro_band": "RESTRICTIVE",
+  "active_pillars_count": 3,
+  "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "hash_sha256": "e506d0c6ecf34444575e3ec71ea30f9d168ff4af1be835b1e7b5d63d05cb5fbf",
+  "verify_url": "https://pulseledger.io/api/public/verify?market=CRYPTO25",
+  "informational_only": true
+}

@@ -15,7 +15,8 @@ from pathlib import Path
 from verify_anchors import verify_chain_file
 
 ROOT = Path(__file__).parent
-MARKETS = ("US", "BR", "UK", "EU", "CN")
+MARKETS = ("US", "BR", "UK", "EU", "CN", "BTC", "ETH", "CRYPTO25")
+OPTIONAL_MARKETS = {"BTC", "ETH", "CRYPTO25"}
 SOURCE = "https://pulseledger.io/api/public/verify?market="
 
 
@@ -50,7 +51,10 @@ def update(root: Path = ROOT, fetch=fetch_chain) -> list[str]:
     for market in MARKETS:
         file = root / "chains" / f"{market}.json"
         stored[market] = json.loads(file.read_text(encoding="utf-8"))["records"] if file.exists() else []
-        chains[market] = fetch(market)
+        chain = fetch(market)
+        if not chain.get("records") and market in OPTIONAL_MARKETS and not stored[market]:
+            continue
+        chains[market] = chain
         check_chain(market, chains[market], stored[market])
 
     added = []
