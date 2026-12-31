@@ -1,0 +1,16 @@
+{
+  "schema": "pulseledger-sha256-anchor/v1",
+  "market": "ETH",
+  "seq": 2,
+  "trading_date": "2026-12-31",
+  "published_at_utc": "2026-12-31T00:15:04Z",
+  "risk_score": 43.7,
+  "risk_band": "NORMAL",
+  "macro_score": 75,
+  "macro_band": "RESTRICTIVE",
+  "active_pillars_count": 3,
+  "prev_hash": "a7b0cc4b524cde71c35641d01d4583f04d8a9792bdfd054e4ce46d55d437af46",
+  "hash_sha256": "c08d6fb8b11616e430206be85b5d0d5ed6d01c4dad9623116885bfceee87b77f",
+  "verify_url": "https://pulseledger.io/api/public/verify?market=ETH",
+  "informational_only": true
+}

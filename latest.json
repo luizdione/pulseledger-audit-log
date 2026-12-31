@@ -155,6 +155,19 @@
         "active_pillars_count": 3,
         "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
         "hash_sha256": "881822012efed4e98a0e9d0686122f6f2103bfd22179a1dd16baea5d1de37d80"
+      },
+      {
+        "market": "BTC",
+        "seq": 2,
+        "trading_date": "2026-12-31",
+        "published_at_utc": "2026-12-31T00:15:04Z",
+        "risk_score": 57.6,
+        "risk_band": "NORMAL",
+        "macro_score": 75,
+        "macro_band": "RESTRICTIVE",
+        "active_pillars_count": 3,
+        "prev_hash": "881822012efed4e98a0e9d0686122f6f2103bfd22179a1dd16baea5d1de37d80",
+        "hash_sha256": "05f6a0cf68aec9e485ff81127a13a4b25f36f3ae53542cdfcc3f371548ab7e7a"
       }
     ],
     "ETH": [
@@ -170,6 +183,19 @@
         "active_pillars_count": 3,
         "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
         "hash_sha256": "a7b0cc4b524cde71c35641d01d4583f04d8a9792bdfd054e4ce46d55d437af46"
+      },
+      {
+        "market": "ETH",
+        "seq": 2,
+        "trading_date": "2026-12-31",
+        "published_at_utc": "2026-12-31T00:15:04Z",
+        "risk_score": 43.7,
+        "risk_band": "NORMAL",
+        "macro_score": 75,
+        "macro_band": "RESTRICTIVE",
+        "active_pillars_count": 3,
+        "prev_hash": "a7b0cc4b524cde71c35641d01d4583f04d8a9792bdfd054e4ce46d55d437af46",
+        "hash_sha256": "c08d6fb8b11616e430206be85b5d0d5ed6d01c4dad9623116885bfceee87b77f"
       }
     ],
     "CRYPTO25": [
@@ -185,6 +211,19 @@
         "active_pillars_count": 3,
         "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
         "hash_sha256": "e506d0c6ecf34444575e3ec71ea30f9d168ff4af1be835b1e7b5d63d05cb5fbf"
+      },
+      {
+        "market": "CRYPTO25",
+        "seq": 2,
+        "trading_date": "2026-12-31",
+        "published_at_utc": "2026-12-31T00:15:05Z",
+        "risk_score": 40.9,
+        "risk_band": "NORMAL",
+        "macro_score": 75,
+        "macro_band": "RESTRICTIVE",
+        "active_pillars_count": 3,
+        "prev_hash": "e506d0c6ecf34444575e3ec71ea30f9d168ff4af1be835b1e7b5d63d05cb5fbf",
+        "hash_sha256": "432a0995a6be454c651b7817cf50672f0da0d95ccdab00715d7318a156ba1049"
       }
     ]
   }
