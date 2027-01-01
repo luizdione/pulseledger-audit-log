@@ -145,19 +145,6 @@
     "BTC": [
       {
         "market": "BTC",
-        "seq": 1,
-        "trading_date": "2026-12-30",
-        "published_at_utc": "2026-12-30T20:18:45Z",
-        "risk_score": 57.6,
-        "risk_band": "NORMAL",
-        "macro_score": 75,
-        "macro_band": "RESTRICTIVE",
-        "active_pillars_count": 3,
-        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
-        "hash_sha256": "881822012efed4e98a0e9d0686122f6f2103bfd22179a1dd16baea5d1de37d80"
-      },
-      {
-        "market": "BTC",
         "seq": 2,
         "trading_date": "2026-12-31",
         "published_at_utc": "2026-12-31T00:15:04Z",
@@ -168,22 +155,22 @@
         "active_pillars_count": 3,
         "prev_hash": "881822012efed4e98a0e9d0686122f6f2103bfd22179a1dd16baea5d1de37d80",
         "hash_sha256": "05f6a0cf68aec9e485ff81127a13a4b25f36f3ae53542cdfcc3f371548ab7e7a"
-      }
-    ],
-    "ETH": [
+      },
       {
-        "market": "ETH",
-        "seq": 1,
-        "trading_date": "2026-12-30",
-        "published_at_utc": "2026-12-30T20:18:45Z",
-        "risk_score": 43.7,
+        "market": "BTC",
+        "seq": 3,
+        "trading_date": "2027-01-01",
+        "published_at_utc": "2027-01-01T00:15:04Z",
+        "risk_score": 56.8,
         "risk_band": "NORMAL",
         "macro_score": 75,
         "macro_band": "RESTRICTIVE",
         "active_pillars_count": 3,
-        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
-        "hash_sha256": "a7b0cc4b524cde71c35641d01d4583f04d8a9792bdfd054e4ce46d55d437af46"
-      },
+        "prev_hash": "05f6a0cf68aec9e485ff81127a13a4b25f36f3ae53542cdfcc3f371548ab7e7a",
+        "hash_sha256": "511e8e4a0e1b6e900453ed490ea0badf2c71b2ff1f50d9aeee1833f5ad631689"
+      }
+    ],
+    "ETH": [
       {
         "market": "ETH",
         "seq": 2,
@@ -196,22 +183,22 @@
         "active_pillars_count": 3,
         "prev_hash": "a7b0cc4b524cde71c35641d01d4583f04d8a9792bdfd054e4ce46d55d437af46",
         "hash_sha256": "c08d6fb8b11616e430206be85b5d0d5ed6d01c4dad9623116885bfceee87b77f"
-      }
-    ],
-    "CRYPTO25": [
+      },
       {
-        "market": "CRYPTO25",
-        "seq": 1,
-        "trading_date": "2026-12-30",
-        "published_at_utc": "2026-12-30T20:18:46Z",
+        "market": "ETH",
+        "seq": 3,
+        "trading_date": "2027-01-01",
+        "published_at_utc": "2027-01-01T00:15:04Z",
         "risk_score": 40.9,
         "risk_band": "NORMAL",
         "macro_score": 75,
         "macro_band": "RESTRICTIVE",
         "active_pillars_count": 3,
-        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
-        "hash_sha256": "e506d0c6ecf34444575e3ec71ea30f9d168ff4af1be835b1e7b5d63d05cb5fbf"
-      },
+        "prev_hash": "c08d6fb8b11616e430206be85b5d0d5ed6d01c4dad9623116885bfceee87b77f",
+        "hash_sha256": "ce0ebdd36533daaf70f5be1c943d58905daa51774c1407575647445238efaee0"
+      }
+    ],
+    "CRYPTO25": [
       {
         "market": "CRYPTO25",
         "seq": 2,
@@ -224,6 +211,19 @@
         "active_pillars_count": 3,
         "prev_hash": "e506d0c6ecf34444575e3ec71ea30f9d168ff4af1be835b1e7b5d63d05cb5fbf",
         "hash_sha256": "432a0995a6be454c651b7817cf50672f0da0d95ccdab00715d7318a156ba1049"
+      },
+      {
+        "market": "CRYPTO25",
+        "seq": 3,
+        "trading_date": "2027-01-01",
+        "published_at_utc": "2027-01-01T00:15:05Z",
+        "risk_score": 36,
+        "risk_band": "NORMAL",
+        "macro_score": 75,
+        "macro_band": "RESTRICTIVE",
+        "active_pillars_count": 3,
+        "prev_hash": "432a0995a6be454c651b7817cf50672f0da0d95ccdab00715d7318a156ba1049",
+        "hash_sha256": "3779c71707123e8f73dad40f3f7b3336935f0275383348cc857ec41ceeac846c"
       }
     ]
   }
