@@ -2,13 +2,13 @@
   "schema": "pulseledger-sha256-chain/v1",
   "market": "BTC",
   "hash_algorithm": "SHA-256 (canonical sorted-key JSON, prev_hash chained from 64 zeros)",
-  "exported_at_utc": "2027-01-01T07:16:41Z",
+  "exported_at_utc": "2027-01-02T06:48:02Z",
   "verification": {
     "valid": true,
-    "count": 3,
+    "count": 4,
     "first_date": "2026-12-30",
-    "last_date": "2027-01-01",
-    "last_hash": "511e8e4a0e1b6e900453ed490ea0badf2c71b2ff1f50d9aeee1833f5ad631689",
+    "last_date": "2027-01-02",
+    "last_hash": "f2d7e96c53b0df8931a99607e4a161738feceda042ccbba19664b334eae22a70",
     "error": null
   },
   "records": [
@@ -50,6 +50,19 @@
       "active_pillars_count": 3,
       "prev_hash": "05f6a0cf68aec9e485ff81127a13a4b25f36f3ae53542cdfcc3f371548ab7e7a",
       "hash_sha256": "511e8e4a0e1b6e900453ed490ea0badf2c71b2ff1f50d9aeee1833f5ad631689"
+    },
+    {
+      "market": "BTC",
+      "seq": 4,
+      "trading_date": "2027-01-02",
+      "published_at_utc": "2027-01-02T00:15:09Z",
+      "risk_score": 51.1,
+      "risk_band": "NORMAL",
+      "macro_score": 75,
+      "macro_band": "RESTRICTIVE",
+      "active_pillars_count": 3,
+      "prev_hash": "511e8e4a0e1b6e900453ed490ea0badf2c71b2ff1f50d9aeee1833f5ad631689",
+      "hash_sha256": "f2d7e96c53b0df8931a99607e4a161738feceda042ccbba19664b334eae22a70"
     }
   ]
 }
